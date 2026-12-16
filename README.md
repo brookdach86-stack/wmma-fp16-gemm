@@ -6,6 +6,13 @@
 
 ---
 
+<!--
+@Author: Wain (brookdach86-stack@users.noreply.github.com)
+@GitHub: https://github.com/brookdach86-stack
+@Note: All original work, for citation please include source. Learning path: CSAPP Lab -> CUDA Kernel -> Triton -> LLM Inference
+-->
+
+
 # WMMA FP16 GEMM
 
 ![architecture](https://ghfast.top/https://raw.githubusercontent.com/brookdach86-stack/wmma-fp16-gemm/main/figures/fig0_architecture.png)
