@@ -1,4 +1,4 @@
-![Original Work](https://img.shields.io/badge/Original-Wain-brightgreen)
+![Original Work](https://img.shields.io/badge/Original-Wei%20Luo-brightgreen)
 ![GPG Signed](https://img.shields.io/badge/GPG-Signed-brightgreen)
 ![License Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue)
 ![Target HW](https://img.shields.io/badge/Target%20HW-RTX%205060%20Laptop%20(sm_120%2C26SM%2C32MB%20L2)-brightgreen)
@@ -7,7 +7,7 @@
 ---
 
 <!--
-@Author: Wain (brookdach86-stack@users.noreply.github.com)
+@Author: Wei Luo (brookdach86-stack@users.noreply.github.com)
 @GitHub: https://github.com/brookdach86-stack
 @Note: All original work, for citation please include source. Learning path: CSAPP Lab -> CUDA Kernel -> Triton -> LLM Inference
 -->
